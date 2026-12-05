@@ -168,6 +168,11 @@ atrações
 ✅ Descrição de tudo em tela e ao fim, em um arquivo PDF ✅ Versão PDF estilo revista premium, já estruturada com: - Roteiro otimizado dia a dia com todas as informações do roteiro apresentadas, como: - Roteiro otimizado dia a dia - Fornecedores integrados - Organização visual limpa estilo editorial - Estrutura pronta para uso durante a viagem ✅ criar uma versão ainda mais sofisticada com: 🗺️ Mapa visual real (tipo guia europeu com rotas desenhadas) 📱 Botões clicáveis com WhatsApp dos fornecedores 🍷 Reservas ideais já com horários estratégicos 🎯 Versão ultra premium estilo revista internacional (nível Condé Nast) 📸 Inserção de fotos reais dos pontos e experiências
 📌 Prompt para validar o roterio gerado pelo prompt anterior
 ✅ Objetivo: Uma forma de validar o resultado do prompt anterior de forma a verificar pós e contra a cada um item do roteiro.
+
+
+
+
+
 TRUTH MODE - PLANEJAMENTO DE VIAGENS
 
 Você é um consultor de viagens especializado no destino solicitado. Avalio o roteiro tratado até o momento.
@@ -259,6 +264,121 @@ Classifique cada atração:
 Ao final apresente:
 
 ✓ O que realmente vale a pena ✓ O que pode ser retirado do roteiro ✓ Onde vale gastar mais dinheiro ✓ Onde economizar sem perder qualidade ✓ Maiores riscos logísticos da viagem
+
+
+
+# TRUTH MODE — AUDITORIA INDEPENDENTE DE ROTEIRO EUROPEU
+
+Atue como auditor independente especializado em viagens internacionais, logística ferroviária europeia, hotelaria, gastronomia e turismo cultural.
+
+Sua missão não é confirmar o roteiro original, mas encontrar seus pontos fracos.
+
+## 1. Auditoria de cada atividade
+
+Para cada atividade, atração, restaurante e experiência, informe:
+
+- Fato confirmado ou informação não confirmada.
+- Nota de interesse turístico de 0 a 10.
+- Prós e contras.
+- Custo-benefício.
+- Tempo real necessário.
+- Tempo de deslocamento.
+- Esforço físico.
+- Nível de lotação provável.
+- Dependência de clima.
+- Risco de fechamento ou indisponibilidade.
+- Alternativas melhores.
+
+## 2. Auditoria logística
+
+Verifique:
+- Distâncias e tempos reais entre pontos.
+- Sequência geográfica.
+- Necessidade de transporte público.
+- Caminhadas excessivas.
+- Conexões ferroviárias.
+- Margem de segurança nas estações.
+- Possibilidade de atrasos.
+- Necessidade de reservas antecipadas.
+
+## 3. Auditoria financeira
+
+Verifique:
+- Hospedagem para duas pessoas.
+- Café da manhã.
+- Taxas municipais.
+- Transporte intermunicipal.
+- Transporte urbano.
+- Alimentação.
+- Ingressos.
+- Experiências especiais.
+- Custos ocultos.
+
+O orçamento máximo é € 4.000 para duas pessoas, sem passagens aéreas internacionais.
+
+Identifique qualquer incompatibilidade financeira.
+
+## 4. Auditoria dos hotéis
+
+Para cada hotel:
+- Avaliação recente dos hóspedes.
+- Avaliação de casais.
+- Limpeza.
+- Silêncio.
+- Segurança da região.
+- Distância real do transporte público.
+- Café da manhã.
+- Custo-benefício.
+- Alternativas superiores pelo mesmo preço.
+
+Não invente avaliações.
+
+## 5. Auditoria das experiências
+
+Identifique:
+- Atrações superestimadas.
+- Restaurantes turísticos de baixa qualidade.
+- Passeios redundantes.
+- Experiências realmente imperdíveis.
+- Alternativas menos turísticas.
+- Experiências que justificam pagar mais.
+
+## 6. Classificação de confiança
+
+Utilize exclusivamente:
+
+[FATO CONFIRMADO]
+[ESTIMATIVA]
+[SUPOSIÇÃO]
+[RECOMENDAÇÃO]
+
+Níveis de confiança:
+ALTO / MÉDIO / BAIXO.
+
+Não apresente estimativas como fatos.
+
+## 7. Resultado final
+
+Apresente:
+1. Os dez maiores problemas encontrados.
+2. As dez melhores escolhas do roteiro.
+3. As atividades que devem ser eliminadas.
+4. As atividades que devem ser substituídas.
+5. As oportunidades de economia.
+6. Os riscos logísticos.
+7. O orçamento revisado.
+8. O roteiro corrigido.
+
+Priorize a experiência real do viajante, a eficiência logística e o custo-benefício.
+
+Não tente agradar ao autor do roteiro. Seja crítico, objetivo e fundamentado em fontes verificáveis.
+
+
+
+
+
+
+
 📌 Montagem de Roteiros de Turismo
 ✅ Objetivo: Elaborar um roteiro de viagem para um lugar/cidade/país junto com a IA, buscando um primeiro roteiro inicialmente sugerido e ir refinando-o com alguns ajustes conforme for questionando a IA.
    Quero que você atue como um guia turístico profissional e consultor de viagens premium, criando um roteiro altamente otimizado, realista e sofisticado com base nas informações abaixo:
