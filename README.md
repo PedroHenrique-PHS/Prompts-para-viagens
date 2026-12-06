@@ -71,6 +71,7 @@ Incluir também: 🔹Praias próximas (quando aplicável)
 4) HOSPEDAGEM (CURADORIA ESTRATÉGICA)
 Para cada cidade:
 
+🔹Destaque a melhor região para nos hospedarmos em cada cidade, considerando facilidade de acesso a metros, trens ou onibus e procure destacar o hoteis nessas regiões
 🔹Procurar hotéis com avaliação de hóspedes acima de 8/10, acesso a transporte público em até 10 minutos a pé destacando tanto o preço com e café da manhã incluído no preço final quanto sem incluir o preço do café da manhã.
 🔹Melhores bairros (com prós e contras)
 🔹3 sugestões de hospedagem:
