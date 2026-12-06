@@ -71,7 +71,9 @@ Incluir também: 🔹Praias próximas (quando aplicável)
 4) HOSPEDAGEM (CURADORIA ESTRATÉGICA)
 Para cada cidade:
 
-🔹Destaque a melhor região para nos hospedarmos em cada cidade, considerando facilidade de acesso a metros, trens ou onibus, proximidade com a área dos restaurantes e facilidades para chegar aos principais pontos turísticos e procure destacar o hoteis nessas regiões
+🔹Destaque a melhor região para nos hospedarmos em cada cidade, considerando: Transporte público: proximidade de metrô, trem, bonde ou ônibus, preferencialmente até 5 minutos a pé; Gastronomia: proximidade de restaurantes, cafés, mercados e áreas agradáveis para jantar; Turismo: facilidade para chegar aos principais pontos turísticos, preferencialmente caminhando e Logística: facilidade de acesso às estações ferroviárias, terminais rodoviários e conexões com aeroportos. Procure destacar o hoteis nessas regiões
+🔹Desconsidere regiões com os pontos negativos: barulho, preços elevados, distância de atrações ou movimento noturno.
+🔹Não vou recomendar automaticamente o centro histórico como melhor região. Fficar a 5 minutos de uma estação central, em um bairro com bons restaurantes, é muito mais interessante do que ficar no meio da área turística.
 🔹Procurar hotéis com avaliação de hóspedes acima de 8/10, acesso a transporte público em até 10 minutos a pé destacando tanto o preço com e café da manhã incluído no preço final quanto sem incluir o preço do café da manhã.
 🔹Melhores bairros (com prós e contras)
 🔹3 sugestões de hospedagem:
@@ -80,15 +82,16 @@ melhor custo-benefício
 mais romântico
 melhor localização
 impacto na logística.
-Para cada hotel incluir:
 
-preço médio
-nível de conforto e limpeza
-perfil do público
-avaliação de casais
-nível de silêncio/barulho
-segurança da região
-facilidade de deslocamento
+Para cada hotel incluir:
+🔹preço médio
+🔹nível de conforto e limpeza
+🔹perfil do público
+🔹avaliação de casais
+🔹nível de silêncio/barulho
+🔹segurança da região
+🔹facilidade de deslocamento
+
 5) GASTRONOMIA E EXPERIÊNCIAS LOCAIS
 🔹Pratos típicos imperdíveis por destino
 🔹Restaurantes recomendados:
@@ -107,21 +110,40 @@ museus
 feiras
 apresentações
 6) EXPERIÊNCIAS DIFERENCIADAS
-🔹Atividades únicas (pouco turísticas ou exclusivas)
-🔹Experiências românticas especiais
+Para cada cidade, vamos procurar:
+🔹 Atividades pouco conhecidas pelos turistas brasileiros,
+🔹Experiências locais autênticas,
+🔹 Passeios românticos para o casal,
+🔹 Passeios premium que realmente justifiquem o preço,
+🔹Passeios de barco, tours privados e experiências panorâmicas,
+🔹Locais especiais para comemorações e fotografias,
+🔹Incluir uma experiência surpresa em algum dia da viagem,
+🔹incluir algo diferente do restante do roteiro, sem necessariamente ser caro. Pode ser um jantar em local especial, uma pequena cidade próxima, um passeio panorâmico ou uma experiência cultural inesperada,
+🔹Atividades únicas (pouco turísticas ou exclusivas),
+🔹Experiências românticas especiais,
 🔹Passeios premium (barco, balão, tours privados, etc.)
-🔹Sugestão de 1 dia surpresa no roteiro
 
 7) VIDA NOTURNA E SEGURANÇA
+   Para cada cidade, teremos:
+Item	                         Análise
+Melhores regiões noturnas	    Bairros agradáveis para passear e jantar
+Bares e rooftops	             Lugares com boas vistas e ambiente interessante
+Cultura noturna	             Concertos, apresentações e música ao vivo
+Segurança	                   Áreas mais tranquilas e cuidados necessários
+Regiões a evitar	             Locais com problemas documentados ou menor conveniência noturna
+Transporte	                   Como voltar ao hotel com segurança
+
+🔹Também apresentar um guia rápido de segurança, considerando furtos, golpes, transporte noturno e cuidados em áreas movimentadas.
+
+🔹Não trataremos bairros inteiros como perigosos sem evidências: vamos diferenciar criminalidade, ocorrência de furtos e simples desconforto com ambientes noturnos.
 🔹Melhores regiões para sair à noite
 🔹Bares, rooftops e experiências noturnas
 🔹Passeios culturais noturnos
 
-🔹Segurança:
-
-regiões a evitar
-nível de criminalidade
-guia rápido de segurança noturna
+Segurança:
+🔹regiões a evitar
+🔹nível de criminalidade
+🔹guia rápido de segurança noturna
 🔹Apps úteis para transporte e deslocamento
 
 8) CUSTOS E PLANEJAMENTO FINANCEIRO
@@ -137,22 +159,34 @@ atrações
 
 9) CONTEXTO LOCAL E ETIQUETA
 🔹Costumes locais (gorjetas, vestimenta, comportamento)
+🔹Vestimenta	- Igrejas, concertos e restaurantes
 🔹Guia rápido anti-gafes
+🔹Comportamento	- Costumes locais e etiqueta
 🔹Frases úteis no idioma local
-
+🔹Gorjetas	- Quanto deixar e quando
+🔹Restaurantes	- Como pedir, pagar e dividir a conta
 🔹Golpes comuns e como evitar
-🔹Dicas locais pouco conhecidas
+🔹Idioma	- Frases essenciais para turistas
+🔹Dicas - Hábitos e facilidades pouco conhecidos
 
-10) EXPERIÊNCIA VISUAL E FOTOGRÁFICA
+11) EXPERIÊNCIA VISUAL E FOTOGRÁFICA
 🔹Melhores horários para fotos (golden hour)
 🔹Lugares mais bonitos e menos óbvios
 🔹Spots românticos e instagramáveis
+Identificar:
+🔹Melhores horários para fotografar cada atração.
+🔹Golden hour e blue hour.
+🔹Mirantes e vistas panorâmicas.
+🔹Ruas históricas menos movimentadas.
+🔹Locais românticos para fotografias do casal.
+🔹Pontos interessantes que não aparecem em todos os roteiros turísticos.
 
-11) PRATICIDADES DE VIAGEM
+13) PRATICIDADES DE VIAGEM
 🔹Checklist pré-viagem (documentos, seguro, vacinas)
 🔹Necessidade de visto / ETIAS
 🔹Câmbio e uso de cartão
-
+🔹Dinheiro em espécie.
+🔹 Uso de cartões internacionais.
 🔹O que levar na mala (adaptado ao destino)
 🔹Apps úteis (mapas, transporte, reservas)
 
